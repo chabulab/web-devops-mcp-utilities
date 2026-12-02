@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.chabulab/web-devops-mcp-utilities",
+  "title": "Web & DevOps MCP Utility Suite (9 Hosted Tools)",
+  "description": "9 hosted web, DNS/TLS, RDAP, OSV CVE, email MX, tech stack & RAG tools on Apify MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/chabulab",
+  "repository": {
+    "url": "https://github.com/chabulab/web-devops-mcp-utilities",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=chabulab/ai-readiness-site-auditor,chabulab/rag-doc-to-json-cleaner,chabulab/rss-status-delta-monitor,chabulab/bulk-url-redirect-checker,chabulab/domain-email-tls-auditor,chabulab/package-cve-osv-auditor,chabulab/bulk-email-mx-validator,chabulab/rdap-domain-whois-checker,chabulab/website-tech-stack-detector",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <YOUR_APIFY_TOKEN> (free $5/mo Apify credit supported)",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
